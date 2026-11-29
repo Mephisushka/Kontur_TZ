@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контур Кофейня — меню 2.0</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hero-v3.css">
+  <link rel="stylesheet" href="order-states.css">
+  <link rel="stylesheet" href="milk-modal.css">
+  <link rel="stylesheet" href="mobile.css">
+  <script defer src="hero-v3.js"></script>
+  <script defer src="menu.js"></script>
+</head>
+<body>
+  <div class="intro-scroll" id="introHero"><section class="intro-stage" aria-label="Контур Кофейня">
+    <div class="intro-header"><div class="intro-brand"><strong>Контур</strong> Кофейня</div><span>ежедневно с 08:00 до 20:00</span></div>
+    <h1 class="intro-title">Контур <span>Кофейня</span></h1>
+    <div class="intro-message"><p>Кофейня на 2-м этаже</p><h2>Ты выглядишь так, словно<br>нуждаешься в <em>кофе</em> прямо сейчас</h2></div>
+    <div class="intro-objects" aria-hidden="true"><img class="intro-coffee" src="assets/coffee-cup.png" alt=""><img class="intro-croissant" src="assets/croissant.png" alt=""></div>
+    <p class="intro-hint"><span class="scroll-arrow" aria-hidden="true"><span class="scroll-arrow-line"></span><span class="scroll-arrow-tip"></span></span>Листайте вниз</p>
+    </section>
+  </div>
+  <main>
+    <section class="content" aria-label="Меню и заказ"><div class="menu-panel"><nav id="filters" aria-label="Категории"></nav><div id="menu" role="list"></div><div class="menu-preview" aria-hidden="true"><img src="assets/menu-photos/mocha.jpg" alt=""></div></div>
+      <div class="order-sidebar"><aside id="order" aria-label="Ваш заказ" aria-live="polite"><div class="order-head"><h2>Ваш заказ</h2></div><div id="items"><p class="empty">Добавьте напиток или выпечку из меню</p></div><div id="order-controls" hidden><section class="order-option"><h3>Выберите время</h3><div class="pickup-select"><button id="pickup-toggle" class="pickup-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="pickup-options"><span id="pickup-label">11:40 · ближайшее</span><span class="pickup-chevron" aria-hidden="true"></span></button><div id="pickup-options" class="pickup-options" role="listbox" aria-label="Время получения" hidden><button type="button" role="option" data-value="11:40" aria-selected="true">11:40 · ближайшее</button><button type="button" role="option" data-value="12:00" aria-selected="false">12:00</button><button type="button" role="option" data-value="12:10" aria-selected="false">12:10</button><button type="button" role="option" data-value="12:20" aria-selected="false">12:20</button></div><input type="hidden" id="pickup" value="11:40"></div></section><section class="order-option"><h3>Как оплатите</h3><label><input type="radio" name="payment" value="Банковская карта" checked> Картой</label><label><input type="radio" name="payment" value="Пропуск"> Пропуском <small>Удержание из зарплаты</small></label></section><div class="order-total"><span>Итого</span><strong id="total">0 ₽</strong></div><button id="submit" class="submit" type="button">Подтвердить заказ</button></div><div id="order-result" hidden></div></aside>
+        <section class="cafe-load" data-load="medium" aria-label="Загрузка кофейни"><p>Загрузка кофейни:</p><strong>Умеренная</strong><p>Ожидание около 8 минут</p></section>
+      </div>
+    </section>
+  </main>
+  <footer>Все права защищены. 2026</footer>
+  <div class="mobile-cart" id="mobile-cart" aria-label="Краткая информация о заказе"><div class="mobile-load" id="mobile-load"></div><div class="mobile-cart-body"><div id="mobile-cart-content"></div></div></div>
+  <dialog id="milk-modal" aria-labelledby="milk-title"><form method="dialog"><button class="milk-close" type="button" aria-label="Закрыть">×</button><h2 id="milk-title"></h2><p id="milk-volume"></p><fieldset><legend>Выберите тип молока</legend><label><input type="radio" name="milk" value="Обычное" checked> Обычное</label><label><input type="radio" name="milk" value="Безлактозное"> Безлактозное</label></fieldset><button class="milk-confirm" type="submit"></button></form></dialog>
+</body>
+</html>
